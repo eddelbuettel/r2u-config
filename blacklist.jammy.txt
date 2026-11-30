@@ -58,5 +58,6 @@ acousticTS
 # jags 5.0.* not there yet
 rjags
 runjags
+R2jags
 # riot does not build
 riot
