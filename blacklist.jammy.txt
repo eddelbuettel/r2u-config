@@ -59,5 +59,6 @@ acousticTS
 rjags
 runjags
 R2jags
+BayesTools
 # riot does not build
 riot
