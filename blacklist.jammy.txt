@@ -60,5 +60,7 @@ rjags
 runjags
 R2jags
 BayesTools
+RoBMA
+RoBSA
 # riot does not build
 riot
