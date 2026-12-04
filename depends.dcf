@@ -6,7 +6,7 @@ xml2: libxml2-dev
 s2: libssl-dev
 openssl: libssl-dev
 systemfonts: libfontconfig1-dev libfreetype-dev
-ragg: libfreetype6-dev libpng-dev libtiff-dev libjpeg-dev libwebp-dev
+ragg: libfreetype-dev libpng-dev libtiff-dev libjpeg-dev libwebp-dev
 textshaping: libharfbuzz-dev libfribidi-dev 
 gmp: libgmp-dev
 RPostgres: libpq-dev
@@ -222,7 +222,7 @@ xtensor: git
 frailtyMMpen: libgsl-dev
 rhdf5filters: libzstd-dev
 trackViewer: libcurl4-openssl-dev
-R2SWF: libfreetype6-dev
+R2SWF: libfreetype-dev
 twingp: liblapacke-dev
 sphereTessellation: libgmp-dev libmpfr-dev
 flashlighttext: cmake git libboost-dev libboost-program-options-dev libboost-system-dev libboost-thread-dev libboost-test-dev
@@ -275,7 +275,7 @@ openmpt: libopenmpt-dev portaudio19-dev
 BayesChange: libgsl-dev
 flint: libgmp-dev libmpfr-dev libflint-dev
 pak: libcurl4-openssl-dev
-sysfonts: libfreetype6-dev
+sysfonts: libfreetype-dev
 PKI: libssl-dev
 showtext: libfreetype6-dev
 Rmpfr: libgmp-dev libmpfr-dev
@@ -396,3 +396,5 @@ SurfaceMesh: libgmp-dev libmpfr-dev libboost-dev
 cvxoptdes: cmake
 ceres: cmake
 CompCausal: r-cran-manifoldoptim
+gridmicrotex: libfreetype-dev libharfbuzz-dev libfribidi-dev
+zuhttp: libssl-dev
