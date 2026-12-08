@@ -158,3 +158,7 @@ postlink
 # rjags
 # BioConductor package still wired to jags 4.* (and Python ?)
 infercnv
+# Needs an Eigen 5.0.x change (which we PR'ed)
+neuronsDG
+# Borked build
+eigentrail
