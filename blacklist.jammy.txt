@@ -64,3 +64,7 @@ RoBMA
 RoBSA
 # riot does not build
 riot
+# does not build with the c++ compiler
+multimod
+# uses C++23 which jammy does not quite support
+glazelite
