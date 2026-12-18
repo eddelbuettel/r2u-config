@@ -63,7 +63,7 @@ BayesTools
 RoBMA
 RoBSA
 # riot does not build
-riot
+# riot
 # does not build with the c++ compiler
 multimod
 # uses C++23 which jammy does not quite support
