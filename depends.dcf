@@ -398,3 +398,4 @@ ceres: cmake
 CompCausal: r-cran-manifoldoptim
 gridmicrotex: libfreetype-dev libharfbuzz-dev libfribidi-dev
 zuhttp: libssl-dev
+raylibr: libx11-dev libxrandr-dev libxinerama-dev libxcursor-dev libxi-dev libxext-dev libgl-dev
